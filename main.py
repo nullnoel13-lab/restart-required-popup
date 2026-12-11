@@ -2,7 +2,7 @@
 
 Writes exactly one line to /output/entry.txt when run: the brutally
 honest 'Restart Required to Install Updates' popup, interrupting at
-the worst possible moment.
+the worst possible moment for the most pointless possible update.
 
 Self-contained: no network, no input files, no secrets, no arguments.
 The output directory defaults to /output (the grader sandbox) and can
@@ -18,9 +18,9 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Restart required: I could have updated at 3am, but I waited until "
-    "you were screen-sharing, mid-sentence, with 47 tabs open and "
-    "nothing saved."
+    "Restart required. You slept 8 hours; I waited for you to share "
+    "your screen with the CEO, 3 hours unsaved. Restarting in 60s to "
+    "install 2 new emoji. Your 63 tabs will reopen as one blank Notepad."
 )
 
 
@@ -43,9 +43,12 @@ def main() -> None:
     validate_line(LINE)
     output_dir = Path(os.environ.get("OUTPUT_DIR", "/output"))
     output_dir.mkdir(parents=True, exist_ok=True)
+    out = output_dir / "entry.txt"
     # Write exactly the line, no trailing newline, so the file holds
     # 1-199 UTF-8 characters and is not only whitespace.
-    (output_dir / "entry.txt").write_text(LINE, encoding="utf-8")
+    out.write_text(LINE, encoding="utf-8")
+    # The grader reads /output as another user: keep the file readable.
+    os.chmod(out, 0o644)
 
 
 if __name__ == "__main__":

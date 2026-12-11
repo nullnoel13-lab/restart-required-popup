@@ -11,20 +11,30 @@ make.fun bounty `u-bryanphan-restart-required-to-update-the-honest-one-38780de7`
 
 ## The line
 
-> Restart required: I could have updated at 3am, but I waited until you were screen-sharing, mid-sentence, with 47 tabs open and nothing saved.
+> Restart required. You slept 8 hours; I waited for you to share your screen with the CEO, 3 hours unsaved. Restarting in 60s to install 2 new emoji. Your 63 tabs will reopen as one blank Notepad.
 
-141 characters, exactly one line.
+194 characters, exactly one line.
+
+## Why this one (revision 2)
+
+The first version ("I could have updated at 3am, but I waited until you
+were screen-sharing...") had the right shape but one punch. This one
+lands four, in the order the pain arrives:
+
+1. **The confession**: "You slept 8 hours", so it had a whole night and chose not to use it.
+2. **The worst moment, made specific**: sharing your screen *with the CEO*, 3 hours unsaved.
+3. **The stakes vs. the payoff**: a 60-second countdown, all to install *2 new emoji*.
+4. **The aftermath**: 63 tabs come back as one blank Notepad.
 
 ## Candidates considered
 
-1. **Chosen** — "Restart required: I could have updated at 3am, but I waited until you were screen-sharing, mid-sentence, with 47 tabs open and nothing saved." (141 chars)
-   Worst-moment timing in one breath: the honest admission (3am was free), then three concrete pains stacking — screen-sharing, mid-sentence, 47 tabs, nothing saved.
-2. "Restart now, or restart in 10 minutes while you panic-save 47 tabs? I already picked your presentation to ask." (113 chars)
-   Sharp fake-choice joke, but the presentation detail lands softer than screen-sharing mid-sentence.
-3. "Restart in 10 minutes, no snooze: I could have asked at lunch, but ruining your client demo felt more on brand." (113 chars)
-   Funny voice, but "on brand" is a generic punchline where the chosen line keeps piling up specific damage.
-4. "Your computer will restart in 10 minutes. Yes, during the exam. No, the 'remind me later' button was decorative." (115 chars)
-   Clean and relatable, but exam narrows the audience; work screen-share is universal.
+1. **Chosen** (194 chars), above.
+2. "Restart required. I had all night, but I waited until you were screen-sharing with the CEO, 3 hours unsaved. Restarting in 59s. What's new: 2 emoji, and 'Remind me later' now means 'now'." (187 chars)
+   Good, but the ending explains its own joke; the blank Notepad hurts more.
+3. "Restart Required: installing 4 new emoji. I waited all night for you to share your screen with the CEO. Restarting in 60s. Your 63 tabs and 3 unsaved hours will reopen as one blank Notepad." (189 chars)
+   Leads with the emoji, which spends the punchline in the first five words.
+4. "Restart required: I could have updated at 3am, but I waited until you were screen-sharing, mid-sentence, with 47 tabs open and nothing saved." (141 chars)
+   The previous entry: strong timing, but no payoff after the setup.
 
 ## How to run
 
